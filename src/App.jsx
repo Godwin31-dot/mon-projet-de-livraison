@@ -11,7 +11,6 @@ import Footer from './components/Footer'
 import Services from './pages/Services'
 import About from './pages/About'
 import { AuthProvider } from './context/AuthContext'
-
 import './App.css'
 
 

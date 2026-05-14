@@ -1,0 +1,347 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.contact-page {
+  min-height: 100vh;
+  background-color: #f5f0e8;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* ── Navbar ── */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 48px;
+  background-color: #ffffff;
+  box-shadow: 0 1px 0 #e0d9ce;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-logo {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.4rem;
+  color: #1a1a1a;
+  letter-spacing: -0.3px;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 36px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #888;
+  transition: color 0.2s;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: #1a1a1a;
+}
+
+.navbar-profile {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #f5f0e8;
+  border: 1.5px solid #e0d9ce;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.navbar-profile:hover {
+  border-color: #b5a48a;
+}
+
+.profile-icon {
+  font-size: 1rem;
+}
+
+/* ── Main ── */
+.contact-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 24px 80px;
+  animation: fadeUp 0.5s ease both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── En-tête ── */
+.contact-header {
+  margin-bottom: 48px;
+}
+
+.contact-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.6rem;
+  color: #1a1a1a;
+  letter-spacing: -0.5px;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.contact-title span {
+  display: block;
+  width: 36px;
+  height: 3px;
+  background-color: #b5a48a;
+  margin-top: 12px;
+  border-radius: 2px;
+}
+
+.contact-subtitle {
+  font-size: 1rem;
+  color: #888;
+  line-height: 1.7;
+  margin-top: 20px;
+}
+
+/* ── Grille principale ── */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 28px;
+  align-items: start;
+}
+
+/* ── Formulaire ── */
+.contact-form-card {
+  background: #ffffff;
+  border-radius: 2px;
+  padding: 40px;
+  box-shadow:
+    0 2px 4px rgba(0,0,0,0.04),
+    0 8px 32px rgba(0,0,0,0.08);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1.5px solid #e0d9ce;
+  border-radius: 2px;
+  background: #faf8f4;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+  appearance: none;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #c5bdb0;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #b5a48a;
+  background: #ffffff;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.form-group select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23b5a48a' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
+  cursor: pointer;
+}
+
+/* Bouton */
+.contact-btn {
+  padding: 14px 32px;
+  background-color: #1a1a1a;
+  color: #f5f0e8;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.contact-btn:hover {
+  background-color: #333;
+}
+
+.contact-btn:active {
+  transform: scale(0.99);
+}
+
+/* ── Message succès ── */
+.success-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 16px;
+  padding: 40px 20px;
+  min-height: 320px;
+}
+
+.success-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #d4edda;
+  color: #155724;
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-message h3 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.6rem;
+  color: #1a1a1a;
+}
+
+.success-message p {
+  font-size: 0.9rem;
+  color: #888;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+/* ── Infos contact ── */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.info-card {
+  background: #ffffff;
+  border-radius: 2px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  box-shadow:
+    0 2px 4px rgba(0,0,0,0.04),
+    0 4px 16px rgba(0,0,0,0.06);
+  transition: transform 0.15s;
+}
+
+.info-card:hover {
+  transform: translateX(4px);
+}
+
+.info-icon {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.info-card h4 {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 6px;
+}
+
+.info-card p {
+  font-size: 0.9rem;
+  color: #1a1a1a;
+  line-height: 1.5;
+}
+
+.info-note {
+  font-size: 0.78rem !important;
+  color: #b5a48a !important;
+  margin-top: 2px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 16px 20px;
+  }
+
+  .navbar-links {
+    display: none;
+  }
+
+  .contact-main {
+    padding: 40px 16px 60px;
+  }
+
+  .contact-form-card {
+    padding: 24px 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-info {
+    grid-template-columns: 1fr;
+  }
+}

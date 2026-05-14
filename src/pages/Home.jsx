@@ -7,8 +7,13 @@ export default function Home() {
 
   const handleChoixRole = (role) => {
     // Passe le rôle via le state de navigation vers Register
+    console.log(role);
     
-    navigate("/register", { state: { role } });
+    if (role === "client") {
+      navigate("/dashclient", { state: { role } });
+    }else {
+      navigate ("/dashdriver")
+    }
   };
 
   return (
